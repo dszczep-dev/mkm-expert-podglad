@@ -139,6 +139,21 @@
     if (desktop.addEventListener) desktop.addEventListener('change', onChange);
   })();
 
+  /* --- formularz zapytania: wstępne wypełnienie z kalkulatora (?kategoria, wymiary, kolor, konfiguracja) --- */
+  (function () {
+    var form = document.querySelector('form[action$="/zapytanie"]');
+    if (!form || !window.URLSearchParams) return;
+    var q = new URLSearchParams(window.location.search);
+    function fill(name, val, max) {
+      var f = form.elements[name];
+      if (f && val && !f.value) f.value = val.slice(0, max);
+    }
+    fill('category', q.get('kategoria'), 20);
+    fill('dimensions', q.get('wymiary'), 120);
+    fill('color', q.get('kolor'), 120);
+    fill('message', q.get('konfiguracja'), 3000);
+  })();
+
   /* --- lightbox --- */
   var lb = null, group = [], idx = 0;
   function build() {

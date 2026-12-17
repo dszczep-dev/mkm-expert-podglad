@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kalkulator wstępnej wyceny | MKM Expert Krzeszyce</title>
+<meta name="description" content="Orientacyjna wycena okien, bram, drzwi i rolet – wybierz produkt, wymiary i opcje, a kalkulator pokaże przedział cenowy.">
+<link rel="canonical" href="https://dszczep-dev.github.io/mkm-expert-podglad/kalkulator">
+<link rel="icon" href="/mkm-expert-podglad/img/logo.png">
+<meta property="og:title" content="Kalkulator wstępnej wyceny | MKM Expert Krzeszyce">
+<meta property="og:description" content="Orientacyjna wycena okien, bram, drzwi i rolet – wybierz produkt, wymiary i opcje, a kalkulator pokaże przedział cenowy.">
+<meta property="og:image" content="https://dszczep-dev.github.io/mkm-expert-podglad/img/logo.png">
+<meta property="og:locale" content="pl_PL">
+<link rel="stylesheet" href="/mkm-expert-podglad/css/style.css">
+<script src="/mkm-expert-podglad/js/init.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"MKM Okna Rolety Bramy Drzwi","alternateName":"MKM Expert","url":"https://dszczep-dev.github.io/mkm-expert-podglad","logo":"https://dszczep-dev.github.io/mkm-expert-podglad/img/logo.png","image":"https://dszczep-dev.github.io/mkm-expert-podglad/img/logo.png","telephone":"+48 733 994 588","email":"krzempekmateusz@wp.pl","address":{"@type":"PostalAddress","streetAddress":"Dworcowa 6","postalCode":"66-435","addressLocality":"Krzeszyce","addressCountry":"PL"},"sameAs":["https://www.facebook.com/MKM.Mateusz.Krzempek"]}</script>
+</head>
+<body><div class="preview-bar">Wersja podglądowa strony – formularz i panel administracyjny działają dopiero po wdrożeniu na serwer.</div>
+<header class="site-header"><div class="wrap bar">
+  <a class="logo" href="/mkm-expert-podglad/" aria-label="MKM Expert – strona główna"><img src="/mkm-expert-podglad/img/logo.png" alt="MKM Expert" width="113" height="68"></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" class="nav"><a href="/mkm-expert-podglad/oferta">Oferta</a><a href="/mkm-expert-podglad/realizacje">Realizacje</a><a href="/mkm-expert-podglad/serwis">Serwis</a><a href="/mkm-expert-podglad/aktualnosci">Aktualności</a><a href="/mkm-expert-podglad/kalkulator" aria-current="page">Kalkulator</a><a href="/mkm-expert-podglad/kontakt">Kontakt</a><span class="soon" title="Już wkrótce">Wynajem sprzętu <small>wkrótce</small></span></nav>
+  <a class="btn fill head-cta" href="tel:+48733994588">733 994 588</a>
+</div></header>
+<main>
+<section class="page-hero"><div class="wrap"><h1>Kalkulator <em>wstępnej wyceny</em></h1><p class="lead">Wybierz produkt i opcje – zobaczysz orientacyjny przedział cenowy. Dokładną ofertę przygotujemy po zapytaniu.</p></div></section>
+<section class="section"><div class="wrap">
+<div class="note demo-note"><strong>Wersja demonstracyjna:</strong> kwoty w kalkulatorze są przykładowe. Zostaną zastąpione cennikiem MKM Expert.</div>
+<noscript><p class="note">Kalkulator wymaga włączonego JavaScriptu. Możesz <a href="/mkm-expert-podglad/zapytanie">wysłać zapytanie o wycenę</a> bez niego.</p></noscript>
+<script type="application/json" id="calc-config">{"products":{"okna":{"label":"Okna","unit":"m2","minArea":0.6,"fields":[{"id":"type","type":"select","label":"Rodzaj okna","options":[{"label":"Okno PVC","rateLow":900,"rateHigh":1400},{"label":"Okno aluminiowe","rateLow":1700,"rateHigh":2700}]},{"id":"width","role":"width","label":"Szerokość","min":30,"max":400,"value":120,"suffix":"cm"},{"id":"height","role":"height","label":"Wysokość","min":30,"max":300,"value":140,"suffix":"cm"},{"id":"glass","type":"select","label":"Szyby","options":[{"label":"dwuszybowe","mul":1},{"label":"trzyszybowe","mul":1.12}]},{"id":"color","type":"select","label":"Kolor","options":[{"label":"standardowy (biały)","mul":1},{"label":"w dekorze / kolorowy","mul":1.15},{"label":"niestandardowy (RAL)","mul":1.3}]},{"id":"qty","role":"qty","label":"Ilość sztuk","min":1,"max":50,"value":1,"suffix":"szt."}]},"bramy":{"label":"Bramy","unit":"m2","minArea":4,"fields":[{"id":"type","type":"select","label":"Rodzaj bramy","options":[{"label":"garażowa segmentowa","rateLow":1100,"rateHigh":1700},{"label":"przemysłowa segmentowa","rateLow":1500,"rateHigh":2400}]},{"id":"width","role":"width","label":"Szerokość","min":30,"max":600,"value":250,"suffix":"cm"},{"id":"height","role":"height","label":"Wysokość","min":30,"max":500,"value":212,"suffix":"cm"},{"id":"drive","type":"select","label":"Napęd","options":[{"label":"ręczna","addLow":0,"addHigh":0},{"label":"z napędem elektrycznym","addLow":1800,"addHigh":2800}]},{"id":"color","type":"select","label":"Kolor","options":[{"label":"standardowy","mul":1},{"label":"niestandardowy (RAL / dekor)","mul":1.2}]},{"id":"qty","role":"qty","label":"Ilość sztuk","min":1,"max":50,"value":1,"suffix":"szt."}]},"drzwi":{"label":"Drzwi","unit":"szt","fields":[{"id":"type","type":"select","label":"Rodzaj drzwi","options":[{"label":"zewnętrzne","rateLow":3500,"rateHigh":6500},{"label":"wewnętrzne","rateLow":900,"rateHigh":2200}]},{"id":"size","type":"select","label":"Wymiar","options":[{"label":"standardowy","mul":1},{"label":"niestandardowy (na wymiar)","mul":1.15}]},{"id":"glass","type":"select","label":"Przeszklenie","options":[{"label":"bez przeszklenia","addLow":0,"addHigh":0},{"label":"z przeszkleniem","addLow":300,"addHigh":800}]},{"id":"color","type":"select","label":"Kolor / dekor","options":[{"label":"standardowy","mul":1},{"label":"dekor (np. Dąb Złoty)","mul":1.1},{"label":"niestandardowy (RAL)","mul":1.25}]},{"id":"qty","role":"qty","label":"Ilość sztuk","min":1,"max":50,"value":1,"suffix":"szt."}]},"rolety":{"label":"Rolety","unit":"m2","minArea":1,"fields":[{"id":"type","type":"select","label":"Rodzaj","options":[{"label":"roleta do okna","rateLow":350,"rateHigh":700}]},{"id":"width","role":"width","label":"Szerokość","min":30,"max":300,"value":120,"suffix":"cm"},{"id":"height","role":"height","label":"Wysokość","min":30,"max":300,"value":150,"suffix":"cm"},{"id":"drive","type":"select","label":"Sterowanie","options":[{"label":"ręczne","addLow":0,"addHigh":0},{"label":"elektryczne","addLow":400,"addHigh":800}]},{"id":"color","type":"select","label":"Kolor","options":[{"label":"standardowy","mul":1},{"label":"niestandardowy","mul":1.1}]},{"id":"qty","role":"qty","label":"Ilość sztuk","min":1,"max":50,"value":1,"suffix":"szt."}]}}}</script>
+<div class="calc" id="calc">
+  <div class="calc-form">
+    <h2>1. Co <em>wyceniamy?</em></h2>
+    <div class="calc-tiles" role="radiogroup" aria-label="Typ produktu"></div>
+    <h2 class="step2">2. Wymiary i <em>opcje</em></h2>
+    <div class="calc-fields"></div>
+  </div>
+  <aside class="calc-result" aria-live="polite">
+    <p class="when">Orientacyjny koszt</p>
+    <p class="calc-range">—</p>
+    <p class="calc-hint"></p>
+    <p class="calc-disclaimer"><strong>To wycena orientacyjna i niewiążąca.</strong> Nie jest ofertą handlową w rozumieniu Kodeksu cywilnego. Ostateczna cena zależy m.in. od dokładnych wymiarów, wyposażenia, montażu i transportu i zostanie ustalona w indywidualnej ofercie.</p>
+    <a class="btn fill" id="calc-send" href="/mkm-expert-podglad/zapytanie">Wyślij zapytanie z tą konfiguracją</a>
+  </aside>
+</div>
+</div></section></main>
+<footer class="site-footer"><div class="wrap foot">
+  <div><strong>MKM Okna Rolety Bramy Drzwi</strong><br>ul. Dworcowa 6, 66-435 Krzeszyce<br>
+    <a href="tel:+48733994588">733 994 588</a> · <a href="mailto:krzempekmateusz@wp.pl">krzempekmateusz@wp.pl</a></div>
+  <div><a href="/mkm-expert-podglad/zapytanie">Zapytanie o wycenę</a> · <a href="/mkm-expert-podglad/polityka-prywatnosci">Polityka prywatności</a><br>
+    <span class="tiny">Partner Handlowy KRISHOME</span></div>
+</div></footer>
+<script src="/mkm-expert-podglad/js/site.js" defer></script>
+<script src="/mkm-expert-podglad/js/calc.js" defer></script>
+
+</body>
+</html>
