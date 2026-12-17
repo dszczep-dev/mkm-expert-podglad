@@ -247,8 +247,8 @@ body.home,body.admin{padding-top:0}
 .showcase:first-of-type{margin-top:0}
 .showcase-main{position:relative;display:flex;align-items:flex-end;min-height:min(78vh,720px);overflow:hidden;background:linear-gradient(135deg,#26262a,#141416)}
 .showcase-main.empty{min-height:320px}
-.showcase-main>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;transition:transform 1.2s}
-.showcase-main:hover>img{transform:scale(1.04)}
+.showcase-main img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;transition:transform 1.2s}
+.showcase-main:hover img{transform:scale(1.04)}
 .showcase-over{position:relative;z-index:1;width:100%;padding:150px 0 44px;pointer-events:none;background:linear-gradient(to top,rgba(14,14,15,.96) 0%,rgba(14,14,15,.7) 50%,transparent 100%)}
 .showcase-over a,.showcase-over .btn{pointer-events:auto}
 .showcase-over h2{margin-bottom:12px;max-width:760px}
@@ -384,3 +384,6 @@ body.home,body.admin{padding-top:0}
 .map-nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:14px}
 .map-nav span{color:var(--muted);font-size:15px}
 .map-nav .btn{color:#fff;text-decoration:none}
+
+/* <picture> nie tworzy własnego boksu - obraz układa się jak bezpośrednie dziecko rodzica */
+picture{display:contents}
