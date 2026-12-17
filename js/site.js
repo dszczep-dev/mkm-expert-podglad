@@ -113,7 +113,7 @@
     var desktop = window.matchMedia('(hover: hover) and (pointer: fine) and (min-width: 901px)');
     var layers = $('[data-depth]', hero).map(function (el) { return { el: el, depth: parseFloat(el.getAttribute('data-depth')) || 0 }; });
     if (!layers.length) return;
-    var MAX = 9;                       // maks. przesunięcie w px (dla depth = 1)
+    var MAX = 16;                      // maks. przesunięcie w px (dla depth = 1)
     var tx = 0, ty = 0, cx = 0, cy = 0, raf = null;
     function render() {
       cx += (tx - cx) * 0.08;          // wygładzanie
