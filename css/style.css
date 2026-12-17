@@ -351,3 +351,15 @@ body.home,body.admin{padding-top:0}
 @media(max-width:900px){.calc{grid-template-columns:1fr}.calc-result{position:static}.calc-fields{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.calc-fields{grid-template-columns:1fr}}
 @media(min-width:901px) and (max-width:1180px){.nav{gap:14px}.nav a,.nav .soon{font-size:15px}}
+
+/* --- sticky pasek kontaktowy (tylko mobile) --- */
+.mobile-bar{display:none}
+@media(max-width:900px){
+  .mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(14,14,15,.96);border-top:2px solid var(--gold);box-shadow:0 -8px 24px rgba(0,0,0,.55);backdrop-filter:blur(6px)}
+  .mobile-bar a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 8px;font-weight:700;font-size:15px;color:#fff;border-radius:2px;text-align:center}
+  .mobile-bar svg{width:20px;height:20px;fill:currentColor;flex:0 0 auto}
+  .mb-call{background:var(--red)}
+  .mb-wa{background:#1fa855}
+  body:not(.admin){padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+  .preview-bar{bottom:calc(68px + env(safe-area-inset-bottom))}
+}
