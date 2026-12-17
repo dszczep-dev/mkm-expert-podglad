@@ -313,3 +313,6 @@ body.home,body.admin{padding-top:0}
 
 /* informacja o producencie: mała, szara, bez akcentu */
 .site-footer .tiny{font-size:12px;color:#7d7970}
+
+/* paralaksa hero: warstwy tekstu */
+.hero-content [data-depth]{will-change:transform}

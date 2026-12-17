@@ -106,6 +106,39 @@
     });
   });
 
+  /* --- paralaksa w hero (tylko desktop z myszą, bez reduced-motion) --- */
+  (function () {
+    var hero = document.querySelector('.hero-photo');
+    if (!hero || reduce || !window.matchMedia) return;
+    var desktop = window.matchMedia('(hover: hover) and (pointer: fine) and (min-width: 901px)');
+    var layers = $('[data-depth]', hero).map(function (el) { return { el: el, depth: parseFloat(el.getAttribute('data-depth')) || 0 }; });
+    if (!layers.length) return;
+    var MAX = 9;                       // maks. przesunięcie w px (dla depth = 1)
+    var tx = 0, ty = 0, cx = 0, cy = 0, raf = null;
+    function render() {
+      cx += (tx - cx) * 0.08;          // wygładzanie
+      cy += (ty - cy) * 0.08;
+      layers.forEach(function (l) {
+        l.el.style.transform = 'translate3d(' + (-cx * MAX * l.depth).toFixed(2) + 'px,' + (-cy * MAX * l.depth).toFixed(2) + 'px,0)';
+      });
+      raf = (Math.abs(tx - cx) > 0.001 || Math.abs(ty - cy) > 0.001) ? requestAnimationFrame(render) : null;
+    }
+    function kick() { if (!raf) raf = requestAnimationFrame(render); }
+    function reset() { layers.forEach(function (l) { l.el.style.transform = ''; }); tx = ty = cx = cy = 0; }
+    // nasłuch na oknie: stały nagłówek leży nad hero i przechwytywałby zdarzenia
+    window.addEventListener('mousemove', function (e) {
+      if (!desktop.matches) return;
+      var r = hero.getBoundingClientRect();
+      if (r.bottom <= 0 || r.top >= window.innerHeight) { tx = 0; ty = 0; kick(); return; } // hero poza ekranem
+      tx = (e.clientX / window.innerWidth - 0.5) * 2;    // -1 .. 1
+      ty = (e.clientY / window.innerHeight - 0.5) * 2;
+      kick();
+    }, { passive: true });
+    document.documentElement.addEventListener('mouseleave', function () { tx = 0; ty = 0; kick(); });
+    var onChange = function () { if (!desktop.matches) reset(); };
+    if (desktop.addEventListener) desktop.addEventListener('change', onChange);
+  })();
+
   /* --- lightbox --- */
   var lb = null, group = [], idx = 0;
   function build() {
