@@ -379,3 +379,8 @@ body.home,body.admin{padding-top:0}
 .faq-a a{color:var(--gold);font-weight:600}
 @keyframes faqin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.faq-a{animation:none}}
+
+/* przycisk Nawiguj pod mapą */
+.map-nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:14px}
+.map-nav span{color:var(--muted);font-size:15px}
+.map-nav .btn{color:#fff;text-decoration:none}
