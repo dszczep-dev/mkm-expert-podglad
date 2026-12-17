@@ -363,3 +363,19 @@ body.home,body.admin{padding-top:0}
   body:not(.admin){padding-bottom:calc(68px + env(safe-area-inset-bottom))}
   .preview-bar{bottom:calc(68px + env(safe-area-inset-bottom))}
 }
+
+/* --- FAQ (accordion na <details>) --- */
+.faq{display:grid;gap:10px}
+.faq details{background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--gold);transition:border-color .25s,background .25s}
+.faq details[open]{border-color:var(--gold);background:var(--panel2)}
+.faq summary{cursor:pointer;list-style:none;padding:18px 54px 18px 22px;font-weight:700;font-size:17px;line-height:1.4;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:26px;font-weight:400;color:var(--gold);transition:transform .25s}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+.faq summary:hover{color:var(--gold)}
+.faq summary:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.faq-a{padding:0 22px 20px;color:#d6d1c6;animation:faqin .3s ease}
+.faq-a p+p{margin-top:10px}
+.faq-a a{color:var(--gold);font-weight:600}
+@keyframes faqin{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.faq-a{animation:none}}
